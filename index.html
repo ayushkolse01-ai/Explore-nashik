@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,17 +6,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Explore Nashik - discover temples, heritage, hills, vineyards and unforgettable local experiences.">
   <title>Explore Nashik | Discover the Soul of Maharashtra</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
   <header class="site-header">
-    <a class="brand" href="#home" aria-label="Explore Nashik home"><span class="brand-mark">✦</span><span>explore<span class="brand-accent">nashik</span></span></a>
+    <a class="brand" href="#home" aria-label="Explore Nashik home">
+      <span class="brand-mark">✦</span>
+      <span>explore<span class="brand-accent">nashik</span></span>
+    </a>
+
     <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
     <nav id="mainNav">
-      <a href="#home">Home</a><a href="#destinations">Destinations</a><a href="#heritage">Heritage</a><a href="#itinerary">Plan a trip</a><a href="#contact" class="nav-cta">Explore now ↗</a>
+      <a href="#home">Home</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#heritage">Heritage</a>
+      <a href="#itinerary">Plan a trip</a>
+      <a href="#connect">Contact</a>
+      <a href="#contact" class="nav-cta">Explore now ↗</a>
     </nav>
   </header>
 
@@ -26,19 +39,35 @@
         <p class="eyebrow light">MAHARASHTRA • INDIA</p>
         <h1>Find your own<br><em>Nashik story.</em></h1>
         <p class="hero-copy">Ancient temples, peaceful hills, timeless heritage and memorable journeys — discover a city with many sides.</p>
-        <div class="hero-actions"><a class="btn btn-primary" href="#destinations">Explore destinations <span>↗</span></a><a class="text-link" href="#heritage">Discover its heritage <span>→</span></a></div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#destinations">Explore destinations <span>↗</span></a>
+          <a class="text-link" href="#heritage">Discover its heritage <span>→</span></a>
+        </div>
       </div>
       <div class="hero-note"><span class="note-line"></span><span>THE LAND OF PILGRIMAGE & CULTURE</span></div>
       <div class="hero-count"><strong>01</strong><span> / YOUR NEXT JOURNEY</span></div>
     </section>
 
     <section class="intro section-wrap">
-      <div class="intro-label"><span class="eyebrow">A CITY OF MANY STORIES</span><span class="tiny-line"></span></div>
-      <div><h2>More than a destination.<br><em>A feeling to take home.</em></h2><p class="intro-copy">Set along the banks of the Godavari, Nashik brings together spiritual landmarks, fascinating history and beautiful landscapes. Whether you have a day or a weekend, there is something worth discovering.</p></div>
+      <div class="intro-label">
+        <span class="eyebrow">A CITY OF MANY STORIES</span>
+        <span class="tiny-line"></span>
+      </div>
+      <div>
+        <h2>More than a destination.<br><em>A feeling to take home.</em></h2>
+        <p class="intro-copy">Set along the banks of the Godavari, Nashik brings together spiritual landmarks, fascinating history and beautiful landscapes. Whether you have a day or a weekend, there is something worth discovering.</p>
+      </div>
     </section>
 
     <section class="destinations section-wrap" id="destinations">
-      <div class="section-heading"><div><p class="eyebrow">MAKE YOUR WAY</p><h2>Places to <em>explore.</em></h2></div><p class="section-side">From peaceful temples to hilltop views,<br>choose the experience that feels right.</p></div>
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">MAKE YOUR WAY</p>
+          <h2>Places to <em>explore.</em></h2>
+        </div>
+        <p class="section-side">From peaceful temples to hilltop views,<br>choose the experience that feels right.</p>
+      </div>
+
       <div class="filter-row" role="group" aria-label="Filter destinations">
         <button class="filter-btn active" data-filter="all">All places</button>
         <button class="filter-btn" data-filter="spiritual">Spiritual</button>
@@ -46,57 +75,128 @@
         <button class="filter-btn" data-filter="heritage">Heritage</button>
         <button class="filter-btn" data-filter="leisure">Leisure</button>
       </div>
+
       <div class="destination-grid" id="destinationGrid">
         <article class="place-card" data-category="spiritual">
           <div class="place-image image-trimbak"><span class="place-number">01</span><span class="place-tag">SPIRITUAL</span></div>
           <div class="place-info"><div><h3>Trimbakeshwar Temple</h3><p>A revered Jyotirlinga shrine near the Brahmagiri hills.</p></div><span class="place-arrow">↗</span></div>
         </article>
+
         <article class="place-card" data-category="heritage">
           <div class="place-image image-pandavleni"><span class="place-number">02</span><span class="place-tag">HERITAGE</span></div>
           <div class="place-info"><div><h3>Pandavleni Caves</h3><p>Ancient rock-cut caves with history and hilltop views.</p></div><span class="place-arrow">↗</span></div>
         </article>
+
         <article class="place-card" data-category="nature">
           <div class="place-image image-anjaneri"><span class="place-number">03</span><span class="place-tag">NATURE & HILLS</span></div>
           <div class="place-info"><div><h3>Anjaneri Hills</h3><p>A scenic trek with wide-open views and fresh mountain air.</p></div><span class="place-arrow">↗</span></div>
         </article>
+
         <article class="place-card" data-category="leisure">
           <div class="place-image image-sula"><span class="place-number">04</span><span class="place-tag">LEISURE</span></div>
           <div class="place-info"><div><h3>Sula Vineyards</h3><p>Relax among vineyards and enjoy the countryside setting.</p></div><span class="place-arrow">↗</span></div>
         </article>
+
         <article class="place-card" data-category="spiritual">
           <div class="place-image image-ramkund"><span class="place-number">05</span><span class="place-tag">SPIRITUAL</span></div>
           <div class="place-info"><div><h3>Ramkund</h3><p>A sacred riverside spot in the heart of old Nashik.</p></div><span class="place-arrow">↗</span></div>
         </article>
+
         <article class="place-card" data-category="nature">
           <div class="place-image image-brahmagiri"><span class="place-number">06</span><span class="place-tag">NATURE & HILLS</span></div>
           <div class="place-info"><div><h3>Brahmagiri Hills</h3><p>A striking landscape connected with the origin of the Godavari.</p></div><span class="place-arrow">↗</span></div>
         </article>
       </div>
+
       <p class="no-results" id="noResults" hidden>No places in this category yet. Try another filter.</p>
     </section>
 
     <section class="heritage-section" id="heritage">
       <div class="heritage-photo"></div>
-      <div class="heritage-content"><p class="eyebrow light">ROOTED IN TIME</p><h2>Where every street<br>holds a <em>story.</em></h2><p>Nashik's identity is shaped by the Godavari, sacred traditions, old neighbourhoods and layers of history. Take time to explore respectfully, talk to local people and notice the details.</p><a class="btn btn-outline" href="#itinerary">Build your day <span>↗</span></a></div>
+      <div class="heritage-content">
+        <p class="eyebrow light">ROOTED IN TIME</p>
+        <h2>Where every street<br>holds a <em>story.</em></h2>
+        <p>Nashik's identity is shaped by the Godavari, sacred traditions, old neighbourhoods and layers of history. Take time to explore respectfully, talk to local people and notice the details.</p>
+        <a class="btn btn-outline" href="#itinerary">Build your day <span>↗</span></a>
+      </div>
     </section>
 
     <section class="itinerary section-wrap" id="itinerary">
-      <div class="section-heading"><div><p class="eyebrow">MAKE IT YOURS</p><h2>Plan a day in <em>Nashik.</em></h2></div><p class="section-side">A simple sample route to help you<br>start planning your visit.</p></div>
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">MAKE IT YOURS</p>
+          <h2>Plan a day in <em>Nashik.</em></h2>
+        </div>
+        <p class="section-side">A simple sample route to help you<br>start planning your visit.</p>
+      </div>
+
       <div class="trip-builder">
-        <div class="trip-intro"><span class="trip-icon">✦</span><h3>Your one-day<br>city escape.</h3><p>Use this sample itinerary as a starting point. Check current timings, travel conditions and local guidance before you go.</p><label for="tripStyle">Choose your travel mood</label><select id="tripStyle"><option value="classic">Classic Nashik</option><option value="spiritual">Spiritual trail</option><option value="nature">Nature & views</option></select></div>
+        <div class="trip-intro">
+          <span class="trip-icon">✦</span>
+          <h3>Your one-day<br>city escape.</h3>
+          <p>Use this sample itinerary as a starting point. Check current timings, travel conditions and local guidance before you go.</p>
+          <label for="tripStyle">Choose your travel mood</label>
+          <select id="tripStyle">
+            <option value="classic">Classic Nashik</option>
+            <option value="spiritual">Spiritual trail</option>
+            <option value="nature">Nature & views</option>
+          </select>
+        </div>
         <div class="timeline" id="timeline" aria-live="polite"></div>
       </div>
     </section>
 
-    <section class="quote-band"><p>“Travel is the art of seeing familiar things with new eyes.”</p><span>TAKE THE SLOW ROAD. FIND YOUR NASHIK.</span></section>
+    <section class="quote-band">
+      <p>“Travel is the art of seeing familiar things with new eyes.”</p>
+      <span>TAKE THE SLOW ROAD. FIND YOUR NASHIK.</span>
+    </section>
 
     <section class="visit-tips section-wrap" id="contact">
-      <div><p class="eyebrow">TRAVEL SMART</p><h2>A few things<br>before you <em>go.</em></h2></div>
-      <div class="tips-grid"><div class="tip"><span>01</span><h3>Plan ahead</h3><p>Check opening hours, entry rules and local transport before leaving.</p></div><div class="tip"><span>02</span><h3>Travel responsibly</h3><p>Keep heritage sites clean, respect local customs and avoid littering.</p></div><div class="tip"><span>03</span><h3>Stay prepared</h3><p>Carry water, comfortable footwear and weather-appropriate clothing.</p></div></div>
+      <div>
+        <p class="eyebrow">TRAVEL SMART</p>
+        <h2>A few things<br>before you <em>go.</em></h2>
+      </div>
+      <div class="tips-grid">
+        <div class="tip"><span>01</span><h3>Plan ahead</h3><p>Check opening hours, entry rules and local transport before leaving.</p></div>
+        <div class="tip"><span>02</span><h3>Travel responsibly</h3><p>Keep heritage sites clean, respect local customs and avoid littering.</p></div>
+        <div class="tip"><span>03</span><h3>Stay prepared</h3><p>Carry water, comfortable footwear and weather-appropriate clothing.</p></div>
+      </div>
+    </section>
+
+    <!-- NEW CONTACT SECTION -->
+    <section class="contact-section section-wrap" id="connect">
+      <p class="eyebrow">LET'S CONNECT</p>
+      <h2>Connect with <em>Explore Nashik.</em></h2>
+      <p>Have questions about Nashik, travel suggestions or tourism enquiries? Get in touch.</p>
+
+      <div class="contact-links">
+        <a href="tel:+919156706302">
+          <span>📞</span>
+          <span><strong>Call me</strong><br>9156706302</span>
+        </a>
+
+        <a href="https://wa.me/919156706302" target="_blank" rel="noopener noreferrer">
+          <span>💬</span>
+          <span><strong>WhatsApp</strong><br>Chat with me</span>
+        </a>
+
+        <a href="https://www.instagram.com/the_ayush_kolse_07/" target="_blank" rel="noopener noreferrer">
+          <span>📸</span>
+          <span><strong>Instagram</strong><br>@the_ayush_kolse_07</span>
+        </a>
+      </div>
     </section>
   </main>
 
-  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">✦</span><span>explore<span class="brand-accent">nashik</span></span></a><p>A student tourism project celebrating Nashik's places, people and heritage.</p><span class="footer-copy">© 2026 EXPLORE NASHIK • MADE WITH CURIOSITY</span></footer>
+  <footer>
+    <a class="brand footer-brand" href="#home">
+      <span class="brand-mark">✦</span>
+      <span>explore<span class="brand-accent">nashik</span></span>
+    </a>
+    <p>A student tourism project celebrating Nashik's places, people and heritage.</p>
+    <span class="footer-copy">© 2026 EXPLORE NASHIK • MADE WITH CURIOSITY</span>
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>
